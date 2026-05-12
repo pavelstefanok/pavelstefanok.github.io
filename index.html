@@ -5,55 +5,122 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Stefan Pavel | Portfolio</title>
     <link rel="stylesheet" href="https://unpkg.com/@mvpcss/vars/index.css">
+    <style>
+        :root {
+            --color-primary: #2563eb;
+            --color-bg: #f8fafc;
+            --color-text: #1e293b;
+            --border-radius: 8px;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: var(--color-text);
+            background-color: var(--color-bg);
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        header {
+            margin-bottom: 3rem;
+            text-align: left;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 1rem;
+        }
+        nav ul {
+            display: flex;
+            gap: 1rem;
+            list-style: none;
+            padding: 0;
+        }
+        h1, h2, h3 {
+            color: #0f172a;
+        }
+        article {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--border-radius);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        article:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+        }
+        footer {
+            margin-top: 4rem;
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+        a {
+            color: var(--color-primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        hr {
+            border: 0;
+            border-top: 1px solid #e2e8f0;
+            margin: 2rem 0;
+        }
+    </style>
 </head>
 <body>
     <header>
         <nav>
-            <a href="/"><b>Stefan Pavel</b></a>
+            <a href="/"><strong>Stefan Pavel</strong></a>
             <ul>
-                <li>Student @ Computer Engineering, TUIASI</li>
+                <li>Bachelor in Computer Engineering [cite: 5]</li>
+                <li>Gheorghe Asachi Technical University of Iasi [cite: 4]</li>
             </ul>
         </nav>
-        <h1>Portfolio</h1>
+        <h1>Engineering Portfolio</h1>
     </header>
+
     <main>
-        <hr>
-        <section>
-            <header>
-                <h2>Projects</h2>
-            </header>
-            
+        <section id="projects">
+            <h2>Projects</h2>
+
             <article>
                 <h3>Modular Distributed ML Engine</h3>
-                <p>A distributed Manager-Worker system using Docker and NumPy to orchestrate neural network training tasks across isolated compute nodes[cite: 10, 11].</p>
+                <p>Architected a distributed Manager-Worker system using Docker to orchestrate neural network training across isolated compute nodes[cite: 11]. Features a custom ML core implemented with NumPy, manual backpropagation, and real-time parameter steering[cite: 13].</p>
+                <p><strong>Stack:</strong> Python, FastAPI, Docker, NumPy [cite: 10]</p>
                 <p><a href="https://github.com/pavelstefanok/Distributed-Modular-ML-Engine">View Repository &rarr;</a></p>
             </article>
 
             <article>
                 <h3>Real-Time Background Removal System</h3>
-                <p>Custom U-Net implementation for precise silhouette extraction, achieving 30+ FPS using NVIDIA CUDA acceleration[cite: 14, 17, 18, 19].</p>
+                <p>Engineered a custom U-Net featuring skip connections and bottleneck layers for precise silhouette extraction[cite: 17]. Leveraged NVIDIA CUDA acceleration to achieve 30+ FPS processing with a recorded 87.8% $IoU$ score[cite: 18, 19].</p>
+                <p><strong>Stack:</strong> Python, PyTorch, OpenCV, CUDA [cite: 14]</p>
                 <p><a href="https://github.com/pavelstefanok/Real-Time-Background-Removal-UNet">View Repository &rarr;</a></p>
             </article>
 
             <article>
                 <h3>High-Performance Algorithmic Visualizer</h3>
-                <p>3D visualization engine for sorting algorithms built with Modern OpenGL and a C-based DLL architecture (75+ FPS)[cite: 20, 22, 23].</p>
+                <p>Developed a 3D visualization engine using Modern OpenGL and a C-based DLL architecture to isolate algorithmic kernels[cite: 22]. Optimized the rendering pipeline for 75+ FPS using low-level VBO synchronization and integrated MATLAB connectivity for performance profiling[cite: 23, 24].</p>
+                <p><strong>Stack:</strong> C, C++, OpenGL, Win32 API, MATLAB [cite: 20, 24]</p>
                 <p><a href="https://github.com/pavelstefanok/GL-Sort-High-Performance-Algorithmic-Visualizer">View Repository &rarr;</a></p>
             </article>
 
             <article>
                 <h3>2D Roguelike Game</h3>
-                <p>Dungeon-crawler game developed in Java, utilizing OOP principles and procedural content generation for map layouts[cite: 25, 28, 29].</p>
+                <p>Architected a dungeon-crawler game applying strict OOP principles[cite: 25, 28]. Implemented procedural content generation for map layouts and integrated combat logic, collision detection, and state persistence.</p>
+                <p><strong>Stack:</strong> Java, OOP [cite: 25]</p>
                 <p><a href="https://github.com/pavelstefanok/Elude-Europa-2D-Game">View Repository &rarr;</a></p>
             </article>
         </section>
     </main>
+
     <footer>
         <hr>
         <p>
-            Contact: <a href="mailto:pavelstefan18@gmail.com">pavelstefan18@gmail.com</a> [cite: 3] | 
+            <strong>Contact:</strong> <a href="mailto:pavelstefan18@gmail.com">pavelstefan18@gmail.com</a> [cite: 3] | 
             <a href="https://github.com/pavelstefanok/">Full GitHub Profile</a>
         </p>
+        <p>&copy; 2026 Stefan Pavel</p>
     </footer>
 </body>
 </html>
